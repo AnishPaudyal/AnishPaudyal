@@ -8,7 +8,6 @@ Computer vision · NLP · RAG systems
 
 **Attention-Based Deep Learning for Bloodstain Pattern Analysis: Improving High-Impact Angle Interpretation**  
 ResNet34 + CBAM · MixUp augmentation · 86.1% accuracy  
-*Submitted to AIAI 2026 · Under Review · Presented at Oklahoma Research Day 2026*
 
 ---
 
